@@ -2,4 +2,4 @@
 
 A basic static html website 
 
-[Go to the website](tthps://PonekeBuildingService.github.io)
+[Go to the website](https://PonekeBuildingService.github.io)

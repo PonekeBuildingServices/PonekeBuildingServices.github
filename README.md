@@ -42,3 +42,26 @@ Static HTML sites have a massive natural advantage in speed and security, but be
 * **JSON-LD Structured Data.** Embed Schema.org markup (like `Article`, `LocalBusiness`, or `FAQPage`) directly into your `<head>` to help your pages qualify for rich search snippets. You can review setup examples in [Google Search Central's structured data guide](https://google.com).
 * **Manual Indexing Pings.** Static sites don't automatically notify search engines when updated, so submit new or heavily edited URLs directly through [Google Search Console](https://google.com).
 
+# Website Improvement Checklist: Pōneke Building Services
+
+The biggest priority for **Pōneke Building Services** is replacing the unfinished placeholder text and duplicate copy, as these hurt your credibility with local homeowners and prevent search engines from ranking your pages.
+
+### 1. Content & Copywriting Fixes
+* **Remove All "Lorem Ipsum" Text.** Replace the Latin placeholder copy under *Repairs and Maintenance*, *Our Work*, *Fully Insured*, and nine of your twelve gallery items (*Sed Tempus*, *Ultrices Magna*, etc.). If you don't have twelve completed projects ready to showcase yet, hide the unfinished gallery cards until you have real photos and descriptions.
+* **Fix Duplicate Section Descriptions.** *Property Inspections*, *Our Blog*, and *Frequently Asked Questions* all use the exact same generic subheading: *"Learn more about everything to do with houses"*. Give each section a unique description tailored to what the user will actually find when they click.
+* **Proofread Typos.** Fix minor spelling and grammar errors to keep the site looking sharp:
+  * *"Environmentaly Friendly"* → **Environmentally Friendly**
+  * *"amd the MBIE tolerances guide... reportng issues"* → **and the MBIE tolerances guide... reporting issues**
+  * *"everytime"* → **every time**
+  * *"Lets us know"* → **Let us know**
+  * *"Vitek to give an old porch..."* → **Vitex to give an old porch...**
+
+### 2. Local SEO & Trust Signals
+* **Highlight Your LBP Credentials Earlier.** Your 22 years of Wellington experience and Licensed Building Practitioner number (`BP166481`) are buried near the bottom under *Why choose us?*. Move your LBP number and trade qualification into the hero banner or top introduction so visitors immediately know you are certified for Restricted Building Work.
+* **Target Wellington Suburbs & Services.** Your `<h1>` is just your business name (*Pōneke Building Services*). Update your main heading and service sections to include high-intent local search terms like *"Wellington Renovations, Alterations & Pre-Purchase Property Inspections"*.
+* **Upgrade from `.github.io` to a Custom Domain.** Hosting on GitHub Pages is great for speed and cost, but connecting a custom `.co.nz` domain (e.g., `ponekebuildingservices.co.nz`) builds significantly more trust with New Zealand clients and makes your email and branding look established.
+
+### 3. Technical & Structural Tweaks
+* **Fix Broken or Unfinished Image Paths.** Several gallery items still point to default template thumbnails (`03.jpg` through `12.jpg`). Ensure every active image has a real photo and descriptive `alt` text (e.g., `alt="Vitex deck replacement in Wellington"`).
+* **Add `LocalBusiness` Schema.** Embed JSON-LD structured data in your `<head>` specifying your business name, Wellington service area, phone number, and LBP credential to help you show up in local Google searches.
+* **Clarify Service Calls-to-Action.** Change generic *"Learn More"* buttons to action-oriented text like *"View Renovation Services"* or *"Book a Property Inspection"*.

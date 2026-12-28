@@ -1,13 +1,25 @@
 <!DOCTYPE HTML>
 <html>
 	<head>
-		<title>Poneke Building Services - A Licensed Building Practitoner working in the Wellington Region</title>
+		<title>Pōneke Building Services Blog - Licensed Building Practitioner</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="/assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="/assets/css/noscript.css" /></noscript>
+		<meta name="description" content="On screen link buttons to utilise a touch screen more on a laptop.">
+ 		<meta name="keywords" content="A simple html website that links all the busineess resources">
+		<meta name="author" content="Daniel Boyd">
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KSV68MWL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 	</head>
 	<body class="is-preload">
+
 
 		<!-- Wrapper -->
 			<div id="wrapper" class="divided">
@@ -19,11 +31,11 @@
 							<p class="major">Article byline here</p>
 							<p>A short text introduction to grab attention and a call to carry on reading</p>
 							<ul class="actions stacked">
-								<li><a href="#first" class="button large wide smooth-scroll-middle">Read</a> <a href="index.html#template-article" class="button large wide smooth-scroll-middle">Keep Browsing Articles</a></li>
+								<li><a href="#first" class="button large wide smooth-scroll-middle">Read</a> <a href="/blog.html" class="button large wide smooth-scroll-middle">Keep Browsing Articles</a></li>
 							</ul>
 						</div>
 						<div class="image">
-							<img src="images/banner.jpg" alt="" />
+							<img src="/images/banner.jpg" alt="" />
 						</div>
 					</section>
 
@@ -279,7 +291,7 @@
 										
 										<div class="content">
 
-											<p><span class="image left"><img src="images/pic01.jpg" alt="" /></span>Daniel Boyd is a Licensed Building Practitioner and Technical Document writer the building and contstruction Industry. He has over 20 years experince working in Residential Building.</p>
+											<p><span class="image left"><img src="/images/pic01.jpg" alt="" /></span>Daniel Boyd is a Licensed Building Practitioner and Technical Document writer the building and contstruction Industry. He has over 20 years experince working in Residential Building.</p>
 
 
 										</div>
@@ -309,14 +321,7 @@
 				<!-- Footer -->
 					<footer class="wrapper style1 align-center">
 						<div class="inner">
-							<ul class="icons">
-								<li><a href="#" class="icon brands style2 fa-twitter"><span class="label">Twitter</span></a></li>
-								<li><a href="#" class="icon brands style2 fa-facebook-f"><span class="label">Facebook</span></a></li>
-								<li><a href="#" class="icon brands style2 fa-instagram"><span class="label">Instagram</span></a></li>
-								<li><a href="#" class="icon brands style2 fa-linkedin"><span class="label">LinkedIn</span></a></li>
-								<li><a href="#" class="icon style2 fa-envelope"><span class="label">Email</span></a></li>
-							</ul>
-							<p>&copy; Untitled. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
+							<div data-include="footer.html"></div>
 						</div>
 					</footer>
 
@@ -330,9 +335,16 @@
 			<script src="/assets/js/breakpoints.min.js"></script>
 			<script src="/assets/js/util.js"></script>
 			<script src="/assets/js/main.js"></script>
-/
-		<!-- Note: Only needed for demo purposes. Delete for production sites. -->
-			<script src="/assets/js/demo.js"></script>
-
+  <script>
+    document.querySelectorAll('[data-include]').forEach(async (el) => {
+      const file = el.getAttribute('data-include');
+      const response = await fetch(file);
+      if (response.ok) {
+        el.innerHTML = await response.text();
+      } else {
+        el.innerHTML = 'Snippet not found.';
+      }
+    });
+  </script>
 	</body>
 </html>

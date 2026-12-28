@@ -6,6 +6,7 @@ A basic static html website
 
 
 # Image Sizes
+https://imageresizer.com/
 
 Gallery thumbnails 360 x 250     
 Gallery Full - 720 x 500    

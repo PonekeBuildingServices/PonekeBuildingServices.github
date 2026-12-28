@@ -4,6 +4,7 @@ A basic static html website
 
 [Go to the website](https://PonekeBuildingServices.github.io)
 
+https://search.google.com/test/rich-results
 
 # Image Sizes
 https://imageresizer.com/

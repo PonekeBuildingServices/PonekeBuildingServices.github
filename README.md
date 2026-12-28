@@ -6,5 +6,11 @@ A basic static html website
 
 
 # Image Sizes
-Gallery thumbnails 360 x 250 
-Gallery Full - 720 x 500
+
+Gallery thumbnails 360 x 250     
+Gallery Full - 720 x 500    
+
+pic01.jpg 434x434    
+spotlight01.jpg 1440 x 900
+
+Banner Image 1440 x 900
